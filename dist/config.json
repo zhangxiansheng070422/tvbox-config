@@ -298,8 +298,8 @@
       "name": "🎬优质资源",
       "type": 1,
       "api": "https://api.yzzy-api.com/inc/apijson.php",
-      "searchable": 0,
-      "quickSearch": 0,
+      "searchable": 1,
+      "quickSearch": 1,
       "filterable": 0
     },
     {
@@ -307,8 +307,8 @@
       "name": "🎬虎牙资源",
       "type": 1,
       "api": "https://www.huyaapi.com/api.php/provide/vod",
-      "searchable": 0,
-      "quickSearch": 0,
+      "searchable": 1,
+      "quickSearch": 1,
       "filterable": 0
     },
     {
@@ -316,8 +316,8 @@
       "name": "🎬鸭鸭资源",
       "type": 1,
       "api": "https://cj.yayazy.net/api.php/provide/vod",
-      "searchable": 0,
-      "quickSearch": 0,
+      "searchable": 1,
+      "quickSearch": 1,
       "filterable": 0
     },
     {
@@ -325,8 +325,8 @@
       "name": "🎬索尼资源",
       "type": 1,
       "api": "https://suoniapi.com/api.php/provide/vod",
-      "searchable": 0,
-      "quickSearch": 0,
+      "searchable": 1,
+      "quickSearch": 1,
       "filterable": 0
     },
     {
@@ -334,8 +334,8 @@
       "name": "🎬快车资源",
       "type": 1,
       "api": "https://caiji.kuaichezy.org/api.php/provide/vod",
-      "searchable": 0,
-      "quickSearch": 0,
+      "searchable": 1,
+      "quickSearch": 1,
       "filterable": 0
     },
     {
@@ -343,8 +343,8 @@
       "name": "🎬闪电资源",
       "type": 1,
       "api": "https://xsd.sdzyapi.com/api.php/provide/vod",
-      "searchable": 0,
-      "quickSearch": 0,
+      "searchable": 1,
+      "quickSearch": 1,
       "filterable": 0
     },
     {
@@ -532,8 +532,8 @@
       "name": "🔞 CK-资源",
       "type": 1,
       "api": "https://ckzy.me/api.php/provide/vod",
-      "searchable": 0,
-      "quickSearch": 0,
+      "searchable": 1,
+      "quickSearch": 1,
       "filterable": 0
     },
     {
@@ -550,8 +550,8 @@
       "name": "🔞细胞资源",
       "type": 1,
       "api": "https://www.xxibaozyw.com/api.php/provide/vod",
-      "searchable": 0,
-      "quickSearch": 0,
+      "searchable": 1,
+      "quickSearch": 1,
       "filterable": 0
     },
     {
@@ -559,8 +559,8 @@
       "name": "🔞香蕉资源",
       "type": 1,
       "api": "https://www.xiangjiaozyw.com/api.php/provide/vod",
-      "searchable": 0,
-      "quickSearch": 0,
+      "searchable": 1,
+      "quickSearch": 1,
       "filterable": 0
     },
     {
@@ -568,8 +568,8 @@
       "name": "🔞-美少女-",
       "type": 1,
       "api": "https://www.msnii.com/api/json.php",
-      "searchable": 0,
-      "quickSearch": 0,
+      "searchable": 1,
+      "quickSearch": 1,
       "filterable": 0
     },
     {
@@ -577,8 +577,8 @@
       "name": "🔞-黄AVZY",
       "type": 1,
       "api": "https://www.pgxdy.com/api/json.php",
-      "searchable": 0,
-      "quickSearch": 0,
+      "searchable": 1,
+      "quickSearch": 1,
       "filterable": 0
     },
     {
@@ -586,8 +586,8 @@
       "name": "🔞白嫖资源",
       "type": 1,
       "api": "https://www.kxgav.com/api/json.php",
-      "searchable": 0,
-      "quickSearch": 0,
+      "searchable": 1,
+      "quickSearch": 1,
       "filterable": 0
     },
     {
@@ -604,8 +604,8 @@
       "name": "🔞大地资源",
       "type": 0,
       "api": "https://dadiapi.com/feifei/",
-      "searchable": 0,
-      "quickSearch": 0,
+      "searchable": 1,
+      "quickSearch": 1,
       "filterable": 0
     },
     {
@@ -613,8 +613,8 @@
       "name": "🔞色猫资源",
       "type": 1,
       "api": "https://caiji.semaozy.net/inc/apijson_vod.php/provide/vod",
-      "searchable": 0,
-      "quickSearch": 0,
+      "searchable": 1,
+      "quickSearch": 1,
       "filterable": 0
     },
     {
@@ -622,8 +622,8 @@
       "name": "🔞-奥斯卡-",
       "type": 1,
       "api": "https://aosikazy.com/api.php/provide/vod",
-      "searchable": 0,
-      "quickSearch": 0,
+      "searchable": 1,
+      "quickSearch": 1,
       "filterable": 0
     }
   ],
