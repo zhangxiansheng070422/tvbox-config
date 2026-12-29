@@ -270,7 +270,7 @@
       "key": "zuidazyco",
       "name": "🎬最大点播",
       "type": 1,
-      "api": "https://zuidazy.me/api.php/provide/vod",
+      "api": "http://zuidazy.me/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
@@ -360,7 +360,7 @@
       "key": "91mdme",
       "name": "🔞麻豆视频",
       "type": 1,
-      "api": "https://91md.me/api.php/provide/vod",
+      "api": "http://91md.me/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
@@ -477,7 +477,7 @@
       "key": "shayuapicom",
       "name": "🔞鲨鱼资源",
       "type": 1,
-      "api": "https://shayuapi.com/api.php/provide/vod",
+      "api": "http://shayuapi.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
@@ -522,7 +522,7 @@
       "key": "wwwjingpinxcom",
       "name": "🔞精品资源",
       "type": 1,
-      "api": "https://www.jingpinx.com/api.php/provide/vod",
+      "api": "http://www.jingpinx.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
@@ -603,7 +603,7 @@
       "key": "dadizy11com",
       "name": "🔞大地资源",
       "type": 0,
-      "api": "https://dadiapi.com/feifei",
+      "api": "https://dadiapi.com/feifei/",
       "searchable": 0,
       "quickSearch": 0,
       "filterable": 0
@@ -628,7 +628,12 @@
     }
   ],
   "lives": [
-    "https://cdn.jsdelivr.net/gh/zhangxiansheng070422/tvbox-config@main/sub/live.txt"
+    {
+      "name": "直播",
+      "type": 0,
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zhangxiansheng070422/tvbox-config/main/sub/live.txt",
+      "playerType": 2
+    }
   ],
   "parses": [],
   "flags": [
@@ -647,5 +652,6 @@
   "ads": [],
   "warningText": "本配置仅用于接入你拥有合法授权的片源与自建媒体库。",
   "updatedAt": "2026-12-16T13:17:18+00:00",
-  "updatedBy": "local"
+  "updatedBy": "local",
+  "rules": []
 }
